@@ -1,0 +1,19 @@
+name: RefontHideHP
+version: '1.0.0'
+main: ru.rizonchik.refonthidehp.RefontHideHP
+api-version: '1.16'
+author: R1zonChik
+depend: [ProtocolLib]
+description: Hide real HP when invisible by spoofing packets (metadata, attributes, scoreboard)
+
+commands:
+  hidehpdebug:
+    description: Debug real/server/fake HP
+    usage: /hidehpdebug
+  refonthidehp:
+    description: Reload plugin
+    usage: /refonthidehp
+
+permissions:
+  refonthidehp.reload:
+    default: op
